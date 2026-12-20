@@ -1,0 +1,30 @@
+/* Aurora Rescue: Polar Lifeline — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #04101f;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  position: fixed; inset: 0;
+  display: grid; place-items: center;
+  background:
+    radial-gradient(1200px 600px at 70% -10%, rgba(64, 224, 178, .16), transparent 60%),
+    radial-gradient(900px 500px at 15% 110%, rgba(38, 102, 184, .22), transparent 60%),
+    #04101f;
+}
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(148, 210, 255, .18);
+  background: #0a1c33;
+  cursor: crosshair;
+}
+#fallback {
+  position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+  color: rgba(210, 235, 255, .0); font-size: 13px; letter-spacing: .04em;
+  pointer-events: none; user-select: none;
+}
